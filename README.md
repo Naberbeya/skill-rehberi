@@ -2,6 +2,8 @@
 
 Bilgisayarındaki herhangi bir skill klasörünü (`~/.agents/skills`, `~/.claude/skills` veya herhangi bir proje/depo klasörü) tarayıp içindeki tüm `SKILL.md` dosyalarını otomatik kategorilere ayıran ve Türkçe/özgün özetlerini çıkaran tek dosyalık web uygulaması.
 
+**Web'de aç:** https://naberbeya.github.io/skill-rehberi/ (294 skill hazır listelenir; kendi klasörünü de tarayabilirsin).
+
 ## Özellikler
 
 - **Sunucusuz, tamamen yerel:** `index.html` dosyasını herhangi bir bilgisayarda doğrudan tarayıcıda açman yeterli; seçilen dosyalar hiçbir yere yüklenmez.
